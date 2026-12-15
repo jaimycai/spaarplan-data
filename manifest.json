@@ -1,34 +1,34 @@
 {
  "schema": 1,
- "gebouwd": "2026-12-14T08:10:09",
+ "gebouwd": "2026-12-15T08:09:24",
  "historie_tot": "2026-12-12",
- "n_deals": 11742,
- "gepubliceerd": "2026-12-14T07:22:36+00:00",
+ "n_deals": 11182,
+ "gepubliceerd": "2026-12-15T07:21:35+00:00",
  "door": "github",
  "bestanden": {
   "deals.json": {
-   "bytes": 9022103,
-   "sha256": "bfcbbd9a1a7b792bf9bd9661817cdf99a1ac576251cc392d4732c510f81ef6aa"
+   "bytes": 8598809,
+   "sha256": "014537e5953206add2e217694afeefb289e8f4fc875935008d05b6ac9b69346c"
   },
   "groepen.json": {
-   "bytes": 423789,
-   "sha256": "0bc38329e3d817b818b548b1e89ddeebdb628f0b77bf06b599e97b142e5415ba"
+   "bytes": 399104,
+   "sha256": "4d15cb59092c2fcfe3dc8c8aa1b7da576ce51e1762b9986677209fd1b2589161"
   },
   "historie.json": {
-   "bytes": 793147,
-   "sha256": "1eb912645a4dbc3e3cf0bfec2819df5ee86fd981b797b9c6ab4085d450b00ec7"
+   "bytes": 762061,
+   "sha256": "84adcd5d7117e3c07827239116afee83b86134866f74a6194de2440b0690e5c0"
   },
   "recepten.json": {
-   "bytes": 630229,
-   "sha256": "3559a56208da30e6c1190d32a727772da5e9ff2990ab733dab85861771ebd059"
+   "bytes": 630303,
+   "sha256": "4aa1ddfdcc810490b7faa697bd811adecde68d115fbc4ae7b0f4441ce8f59374"
   },
   "winkels.json": {
    "bytes": 710102,
    "sha256": "e2fd931c3ccdfdf72d9473fae1092a7bba36a4f311173ce7fcad002e00c2cde4"
   },
   "schap.json": {
-   "bytes": 5169087,
-   "sha256": "77f7bacb96224efed1f3f5765aacd375e836510326b48f03dfddc2844255a85a"
+   "bytes": 5137392,
+   "sha256": "88332b95b4abe723e730d0427bf9c32eb3171f19b172c1dc4da1c1027d1354b7"
   }
  }
 }
